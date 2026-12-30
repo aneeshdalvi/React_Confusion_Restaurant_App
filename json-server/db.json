@@ -262,36 +262,36 @@
   ],
   "feedback": [
     {
-      "firstname": "fdas",
-      "lastname": "afds",
-      "telnum": "134113",
-      "email": "dafdads@daffas.dfdafd",
+      "firstname": "Sample",
+      "lastname": "One",
+      "telnum": "5550100",
+      "email": "sample.one@example.com",
       "agree": true,
       "contactType": "Email",
-      "message": "afadsfds",
+      "message": "Sample feedback",
       "date": "2017-12-04T09:41:49.890Z",
       "id": 1
     },
     {
       "date": "2019-07-27T13:15:10.064Z",
-      "firstname": "Aneesh",
-      "lastname": "Dalvi",
-      "telnum": "4805586213",
-      "email": "adalvi1@asu.edu",
+      "firstname": "Sample",
+      "lastname": "Two",
+      "telnum": "5550101",
+      "email": "sample.two@example.com",
       "agree": false,
       "contactType": "Tel.",
-      "message": "test",
+      "message": "Sample feedback",
       "id": 2
     },
     {
       "date": "2019-07-27T13:17:09.253Z",
-      "firstname": "Simran",
-      "lastname": "Dalvi",
-      "telnum": "2341425132",
-      "email": "ssaf@asf.com",
+      "firstname": "Sample",
+      "lastname": "Three",
+      "telnum": "5550102",
+      "email": "sample.three@example.com",
       "agree": false,
       "contactType": "Tel.",
-      "message": "test1 message",
+      "message": "Sample feedback",
       "id": 3
     }
   ]
