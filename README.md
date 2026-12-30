@@ -13,3 +13,13 @@ Libraries/Components used for this app -
 4. Json-server
 5. Promises (fetch)
 6. React Animations
+
+## Running the backend
+
+Start the API from the `json-server` folder with the request guard, using json-server 0.17 (version 1 has no `--middlewares` option):
+
+```
+npx json-server@0.17.4 --watch db.json -p 3001 --middlewares ./guard.js
+```
+
+The guard allows reading the menu data and submitting comments and feedback. It refuses reading feedback, editing and deleting. It is not authentication, so do not use this as a production backend.
