@@ -14,6 +14,17 @@ Libraries/Components used for this app -
 5. Promises (fetch)
 6. React Animations
 
+## Running the app
+
+Use Node 18 or newer, then install dependencies and start the Vite dev server:
+
+```
+npm install
+npm start
+```
+
+The app is served at `http://localhost:3000`. Production builds are written to `build/` with `npm run build`.
+
 ## Running the backend
 
 Start the API from the `json-server` folder with the request guard, using json-server 0.17 (version 1 has no `--middlewares` option):
